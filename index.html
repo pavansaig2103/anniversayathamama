@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>15 Years — A Love Story ❤️</title>
+<meta name="description" content="A cinematic 15th anniversary digital gift for two very special people."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="CUR" aria-hidden="true"></div>
+<div id="CRG" aria-hidden="true"></div>
+<!-- PROGRESS BAR -->
+<div id="PRG" aria-hidden="true"></div>
+<!-- FILM GRAIN -->
+<div id="GRN" aria-hidden="true"></div>
+
+<!-- ═══════════════════════════════════════
+     SCREEN 1 — THE LOCK
+═══════════════════════════════════════ -->
+<section id="LOCK" role="main" aria-label="Anniversary lock screen">
+  <canvas id="SC" aria-hidden="true"></canvas>
+  <div class="lorb" style="width:420px;height:420px;top:-80px;right:-80px;background:#c9a84c;opacity:.07"></div>
+  <div class="lorb" style="width:320px;height:320px;bottom:-60px;left:-60px;background:#c4857a;opacity:.06"></div>
+  <div class="LC">
+    <p class="lEye">A Surprise for Two Very Special People</p>
+    <h1 class="lT"><em>15</em><br>YEARS</h1>
+    <p class="lSub">A story worth unlocking.</p>
+    <div class="lockWrap">
+      <div class="lGlow"></div>
+      <svg class="lSVG" viewBox="0 0 76 88" aria-hidden="true" focusable="false">
+        <path id="SHK" d="M20 36 L20 22 Q20 6 38 6 Q56 6 56 22 L56 36"
+              fill="none" stroke="#c9a84c" stroke-width="4"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="8" y="34" width="60" height="46" rx="7"
+              fill="rgba(201,168,76,.08)" stroke="#c9a84c" stroke-width="2"/>
+        <circle cx="38" cy="54" r="7" fill="#c9a84c"/>
+        <rect x="35" y="54" width="6" height="13" rx="2.5" fill="#c9a84c"/>
+        <circle cx="38" cy="54" r="3" fill="rgba(0,0,0,.3)"/>
+      </svg>
+    </div>
+    <p class="lTag">&ldquo;Some dates are just dates&hellip;&rdquo;</p>
+    <p class="lTag">&ldquo;&hellip;and some dates change everything.&rdquo;</p>
+    <div class="lIW">
+      <p class="lHint">Enter the date that started it all</p>
+      <input id="DI" type="text" maxlength="10" placeholder="DD-MM-YYYY"
+             aria-label="Enter their wedding date to unlock the story"
+             autocomplete="off" spellcheck="false" inputmode="numeric"/>
+      <p class="lErr" id="LE" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SCREEN 2 — THE PARTY
+═══════════════════════════════════════ -->
+<section id="PTY" aria-label="Celebration" aria-hidden="true">
+  <canvas id="CC" aria-hidden="true"></canvas>
+  <span class="fmj" style="top:12%;left:6%;animation-delay:0s" aria-hidden="true">🎉</span>
+  <span class="fmj" style="top:18%;right:8%;animation-delay:.4s" aria-hidden="true">❤️</span>
+  <span class="fmj" style="bottom:22%;left:10%;animation-delay:.9s" aria-hidden="true">✨</span>
+  <span class="fmj" style="bottom:16%;right:6%;animation-delay:.25s" aria-hidden="true">💍</span>
+  <span class="fmj" style="top:48%;left:3%;animation-delay:.65s" aria-hidden="true">🥳</span>
+  <span class="fmj" style="top:52%;right:3%;animation-delay:1.1s" aria-hidden="true">🎊</span>
+  <div class="PC">
+    <div class="PW" id="PW">WAIT&hellip; 😂</div>
+    <div class="PM" id="PM">YOU ACTUALLY REMEMBERED<br>THE DATE?!</div>
+    <div class="PS" id="PS">&ldquo;Okay okay&hellip; you&rsquo;re officially allowed in.&rdquo;</div>
+    <button class="EBT" id="EB">ENTER THEIR STORY <span aria-hidden="true">&rarr;</span></button>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     MAIN STORY
+═══════════════════════════════════════ -->
+<main id="STR" aria-label="15th Anniversary Story">
+
+  <!-- ── SCENE 3: THE BEGINNING ── -->
+  <section id="hero" aria-label="The beginning">
+    <div class="orb" style="width:550px;height:550px;top:50%;left:50%;transform:translate(-50%,-50%);background:#c9a84c;opacity:.045"></div>
+    <div class="orb" style="width:280px;height:280px;bottom:10%;right:5%;background:#c4857a;opacity:.065"></div>
+    <p class="hDate rv">30 &middot; 08 &middot; 2012</p>
+    <div class="gl rv d1"></div>
+    <p class="hQ rv d1">&ldquo;One date. Two people.&rdquo;</p>
+    <h2 class="hBIG rv d2">And a <em>lifetime</em><br>that followed.</h2>
+    <div class="hPHO rv d3" id="HPIC">
+      <img src="images/two.jpeg" alt="Mama and Atha — the beginning of their story" loading="eager"/>
+      <div class="sweep" aria-hidden="true"></div>
+    </div>
+    <p class="hAFT rv d4">&ldquo;A story that somehow became 15 years long.&rdquo;</p>
+  </section>
+
+  <!-- ── SCENE 4: THE COUNTER ── -->
+  <section id="CNT" aria-label="15 years together counter">
+    <div class="cBG" aria-hidden="true">15</div>
+    <div class="orb" style="width:260px;height:260px;top:15%;right:8%;background:#c4857a;opacity:.07"></div>
+    <p class="cEye rv">Together since August 30, 2012</p>
+    <div class="cBIG rv d1"><span>15</span></div>
+    <p class="cLBL rv d2">Years Together</p>
+    <div class="cGRD rv d3" aria-label="Time together in detail">
+      <div class="cU"><span class="cN" id="CM" aria-live="off">--</span><span class="cL">Months</span></div>
+      <span class="cDT" aria-hidden="true">&middot;</span>
+      <div class="cU"><span class="cN" id="CD" aria-live="off">--</span><span class="cL">Days</span></div>
+      <span class="cDT" aria-hidden="true">&middot;</span>
+      <div class="cU"><span class="cN" id="CH" aria-live="off">--</span><span class="cL">Hours</span></div>
+      <span class="cDT" aria-hidden="true">&middot;</span>
+      <div class="cU"><span class="cN" id="CMN" aria-live="off">--</span><span class="cL">Minutes</span></div>
+      <span class="cDT" aria-hidden="true">&middot;</span>
+      <div class="cU"><span class="cN" id="CS" aria-live="off">--</span><span class="cL">Seconds</span></div>
+    </div>
+    <p class="cRUN rv d4">&ldquo;And the clock is still running&hellip;&rdquo; ❤️</p>
+  </section>
+
+  <!-- ── SCENE 5: PHRASES ── -->
+  <section id="PH" aria-label="15 years of love in words">
+    <img src="images/six.jpeg" class="phBG" alt="" aria-hidden="true" loading="lazy"/>
+    <div class="vign" aria-hidden="true"></div>
+    <div class="phC">
+      <p class="pL" data-ph>15 years.</p>
+      <p class="pL" data-ph>Countless memories.</p>
+      <p class="pL it" data-ph>Thousands of ordinary days&hellip;</p>
+      <p class="pL it" data-ph>that somehow became extraordinary.</p>
+      <div class="gl" style="margin:2.5rem auto"></div>
+      <p class="pL" data-ph>The laughter.</p>
+      <p class="pL" data-ph>The challenges.</p>
+      <p class="pL" data-ph>The celebrations.</p>
+      <p class="pL" data-ph>The quiet, beautiful days.</p>
+      <div class="gl" style="margin:2.5rem auto"></div>
+      <p class="pL big" data-ph>&ldquo;And through all of it&hellip;&rdquo;</p>
+      <p class="pL big" data-ph>They kept choosing<br>each other.</p>
+    </div>
+  </section>
+
+  <!-- ── SCENE 5B: THE GALLERY ── -->
+  <section id="GAL" aria-label="Memory gallery — every picture tells a story">
+    <div class="gH">
+      <p class="gEye rv">Every Picture Tells a Story</p>
+      <h2 class="gT rv d1">Memories that <em>matter.</em></h2>
+    </div>
+
+    <!-- Beach — wide landscape -->
+    <div class="gC rv">
+      <div class="gWide">
+        <img src="images/six.jpeg" class="gI" alt="Mama and Atha at the beach — side by side" loading="lazy" onclick="openLB(0)"/>
+      </div>
+      <div class="gCAP"><p>&ldquo;Side by side, through every season.&rdquo;</p></div>
+    </div>
+
+    <!-- Couple portrait — polaroid -->
+    <div class="gC rv d1" style="text-align:center">
+      <div class="gPOL tl">
+        <img src="images/two.jpeg" class="gI" alt="Mama and Atha — a travel memory" loading="lazy" onclick="openLB(1)"/>
+        <span class="pc">A moment to remember ❤️</span>
+      </div>
+    </div>
+
+    <!-- Film strip -->
+    <div class="rv d1" aria-label="Photo film strip — memories scrolling by">
+      <div class="fW" id="FW" role="region" aria-label="Scrollable film strip of memories">
+        <div class="fS">
+          <div class="fF">
+            <img src="images/one.jpeg" alt="Family memory — early days" loading="lazy" onclick="openLB(2)" class="gI"/>
+            <span class="fFL">MEMORY 01</span>
+          </div>
+          <div class="fF">
+            <img src="images/seven.jpeg" alt="Family memory — rooftop" loading="lazy" onclick="openLB(3)" class="gI"/>
+            <span class="fFL">MEMORY 02</span>
+          </div>
+          <div class="fF">
+            <img src="images/three.jpeg" alt="Family memory — festive night" loading="lazy" onclick="openLB(4)" class="gI"/>
+            <span class="fFL">MEMORY 03</span>
+          </div>
+          <div class="fF">
+            <img src="images/four.jpeg" alt="Family memory — night together" loading="lazy" onclick="openLB(5)" class="gI"/>
+            <span class="fFL">MEMORY 04</span>
+          </div>
+          <div class="fF">
+            <img src="images/five.jpeg" alt="Family at a temple" loading="lazy" onclick="openLB(6)" class="gI"/>
+            <span class="fFL">MEMORY 05</span>
+          </div>
+          <div class="fF">
+            <img src="images/eight.jpeg" alt="Couple memory — city adventure" loading="lazy" onclick="openLB(7)" class="gI"/>
+            <span class="fFL">MEMORY 06</span>
+          </div>
+        </div>
+      </div>
+      <div class="gCAP" style="margin-top:1rem"><p>&ldquo;Frames from a life well-lived.&rdquo;</p></div>
+    </div>
+
+    <!-- Temple — full width family -->
+    <div class="gC rv" style="margin-top:4rem">
+      <div class="gWide">
+        <img src="images/five.jpeg" class="gI" alt="The whole family at a temple — a family built on love" loading="lazy" onclick="openLB(6)"/>
+      </div>
+      <div class="gCAP"><p>&ldquo;A family built on love.&rdquo;</p></div>
+    </div>
+
+    <!-- Duo -->
+    <div class="gC rv d1">
+      <div class="gDUO">
+        <img src="images/eight.jpeg" class="gI" alt="Mama and Atha — city adventure" loading="lazy" onclick="openLB(7)"/>
+        <img src="images/seven.jpeg" class="gI" alt="Family — rooftop moment" loading="lazy" onclick="openLB(3)"/>
+      </div>
+      <div class="gCAP" style="margin-top:1.5rem"><p>&ldquo;Two places. One family.&rdquo;</p></div>
+    </div>
+
+    <!-- Polaroid alt -->
+    <div class="gC rv" style="text-align:center">
+      <div class="gPOL tr">
+        <img src="images/one.jpeg" class="gI" alt="Early family memory" loading="lazy" onclick="openLB(2)"/>
+        <span class="pc">Where it all began 🌿</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SCENE 7: CHAPTERS ── -->
+  <section id="CHP" aria-label="Story chapters">
+    <div class="chH">
+      <p class="gEye rv">The Story in Chapters</p>
+      <h2 class="gT rv d1">A <em>journey</em><br>through the years.</h2>
+    </div>
+
+    <div class="chap">
+      <p class="chN rv">Chapter 01</p>
+      <h3 class="chT rv d1">&ldquo;Two became one.&rdquo;</h3>
+      <div class="chPW rv d2">
+        <img src="images/two.jpeg" alt="The couple — the beginning" loading="lazy" class="gI" onclick="openLB(1)"/>
+      </div>
+      <div class="gCAP rv d3" style="padding-top:1.5rem">
+        <p>&ldquo;Every love story begins with a single step forward, together.&rdquo;</p>
+      </div>
+    </div>
+
+    <div class="chap">
+      <p class="chN rv">Chapter 02</p>
+      <h3 class="chT rv d1">&ldquo;Then came the adventures.&rdquo;</h3>
+      <div class="chPW rv d2">
+        <img src="images/six.jpeg" alt="Beach memory — adventures together" loading="lazy" class="gI" onclick="openLB(0)"/>
+      </div>
+      <div class="gCAP rv d3" style="padding-top:1.5rem">
+        <p>&ldquo;Places explored. Waves heard. Memories made.&rdquo;</p>
+      </div>
+    </div>
+
+    <div class="chap">
+      <p class="chN rv">Chapter 03</p>
+      <h3 class="chT rv d1">&ldquo;And a family was born.&rdquo;</h3>
+      <div class="chPW rv d2">
+        <img src="images/one.jpeg" alt="Early family days" loading="lazy" class="gI" onclick="openLB(2)"/>
+      </div>
+      <div class="gCAP rv d3" style="padding-top:1.5rem">
+        <p>&ldquo;Little hands. Little faces. A love that multiplied.&rdquo;</p>
+      </div>
+    </div>
+
+    <div class="chap">
+      <p class="chN rv">Chapter 04</p>
+      <h3 class="chT rv d1">&ldquo;And the years kept passing.&rdquo;</h3>
+      <div class="chPW rv d2">
+        <img src="images/three.jpeg" alt="Family — the years passing by" loading="lazy" class="gI" onclick="openLB(4)"/>
+      </div>
+      <div class="gCAP rv d3" style="padding-top:1.5rem">
+        <p>&ldquo;More years. More memories. More love.&rdquo;</p>
+      </div>
+    </div>
+
+    <div class="chap">
+      <p class="chN rv">Chapter 05</p>
+      <h3 class="chT rv d1">&ldquo;Still together.<br>Still smiling.&rdquo;</h3>
+      <div class="chPW rv d2">
+        <img src="images/eight.jpeg" alt="Mama and Atha — still going strong" loading="lazy" class="gI" onclick="openLB(7)"/>
+      </div>
+      <div class="gCAP rv d3" style="padding-top:1.5rem">
+        <p>&ldquo;15 years in, and still going strong.&rdquo;</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SCENE 8: EMOTIONAL CLIMAX ── -->
+  <section id="CLX" aria-label="The real story — the emotional climax">
+    <img src="images/five.jpeg" class="cxBG" id="CXBG" alt="" aria-hidden="true" loading="lazy"/>
+    <div class="cxV" aria-hidden="true"></div>
+    <canvas id="CXPC" style="position:absolute;inset:0;pointer-events:none;width:100%;height:100%" aria-hidden="true"></canvas>
+    <div class="cxC">
+      <p class="cxL" id="CL1">&ldquo;15 years&hellip;&rdquo;</p>
+      <p class="cxL" id="CL2">&ldquo;You might think that&rsquo;s the story.&rdquo;</p>
+      <p class="cxL" id="CL3">&ldquo;But it isn&rsquo;t.&rdquo;</p>
+      <div class="gl" style="margin:3rem auto"></div>
+      <h2 class="cxB" id="CLB">THE REAL STORY&hellip;<br><span class="cxG">BEGINS HERE.</span></h2>
+      <div class="gl" style="margin:3rem auto"></div>
+      <p class="cxE" id="CLE">
+        &ldquo;15 years wasn&rsquo;t the ending.&rdquo;<br>
+        <em>It was just the beginning.</em>
+        <span class="cxHT"> ❤️</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ── SCENE 9: THE FUTURE ── -->
+  <section id="FUT" aria-label="Here is to the future">
+    <canvas id="FTPC" style="position:absolute;inset:0;pointer-events:none;width:100%;height:100%" aria-hidden="true"></canvas>
+    <div class="orb" style="width:360px;height:360px;top:20%;right:-70px;background:#c9a84c;opacity:.07"></div>
+    <div class="orb" style="width:320px;height:320px;bottom:15%;left:-55px;background:#c4857a;opacity:.065"></div>
+    <p class="fH rv">&ldquo;Here&rsquo;s to everything that comes next.&rdquo;</p>
+    <div class="fP rv d1"><span class="ic" aria-hidden="true">❤️</span><span>More laughter.</span></div>
+    <div class="fP rv d2"><span class="ic" aria-hidden="true">✨</span><span>More adventures.</span></div>
+    <div class="fP rv d3"><span class="ic" aria-hidden="true">📸</span><span>More memories.</span></div>
+    <div class="fP rv d4"><span class="ic" aria-hidden="true">😄</span><span>More reasons to annoy each other.</span></div>
+    <div class="fP rv d5"><span class="ic" aria-hidden="true">❤️</span><span>More years.</span></div>
+    <h2 class="fBIG rv d5" style="transition-delay:.9s">
+      &ldquo;And a lifetime<br>still waiting to happen.&rdquo;
+    </h2>
+  </section>
+
+  <!-- ── FINAL SCREEN: THE LETTER ── -->
+  <section id="FIN" aria-label="A heartfelt note for both of you">
+    <div class="fnW">
+      <h2 class="fnT rv">A little note for both of you ❤️</h2>
+      <div class="paper rv d1">
+        <div class="pB">
+          <p>15 years of marriage, countless memories, and somehow you both still manage to make everyone around you believe in love.</p>
+          <p>Keep laughing together.<br>
+             Keep annoying each other.<br>
+             Keep making memories.<br>
+             <span class="emp">Keep choosing each other.</span></p>
+          <div class="pDEC">❤️</div>
+          <p>And most importantly&hellip;</p>
+          <p>Keep being that couple who makes everyone else a little jealous. ❤️😂</p>
+          <p>Here&rsquo;s to 15 years&hellip;</p>
+          <p><em>and to all the years that are still waiting to be written.</em></p>
+          <div class="pDEC">✨ ❤️ ✨</div>
+          <p><span class="emp">Happy 15th Wedding Anniversary!</span> ❤️</p>
+          <p><em>With lots and lots of love.</em></p>
+        </div>
+      </div>
+
+      <div class="fnL">
+        <p class="fnD rv d1">30.08.2012 &rarr; &infin;</p>
+        <h2 class="fn15 rv d2">15 years down.</h2>
+        <h2 class="fnFV rv d3">Forever to go.</h2>
+        <p class="fnHP rv d4">Happy 15th Anniversary ❤️</p>
+        <p class="fnU rv d4">&ldquo;The best chapters are still unwritten.&rdquo;</p>
+        <button class="RBT rv d4" id="RBT">&#8635; REPLAY OUR STORY</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══ LIGHTBOX ═══ -->
+<div id="LB" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="LBI" src="" alt=""/>
+  <div class="lbC" aria-hidden="true">
+    <button class="lbX" id="LBX" aria-label="Close photo viewer">&#10005;</button>
+    <button class="lbNV" id="LBP" aria-label="View previous photo">&#8249;</button>
+    <button class="lbNV" id="LBN" aria-label="View next photo">&#8250;</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
